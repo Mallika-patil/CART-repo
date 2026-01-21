@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Cart - Shopping Cart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="calculator.html">Cart <span id="cartCount" class="cart-count" style="display:none;">0</span></a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <section>
+        <div class="container">
+            <h2>🧺 Your Shopping Cart</h2>
+            <div class="card" style="max-width: 800px; margin: 0 auto;">
+                <div id="cartSummary" class="cart-summary" style="display: none;">
+                    <h3>Your Items:</h3>
+                    <div id="cartItemsList"></div>
+                    <div id="cartTotal" style="font-size: 2em; color: #2e7d32; font-weight: bold; margin-top: 20px;"></div>
+                </div>
+                <div id="emptyCart" style="text-align: center; padding: 40px;">
+                    <h3>🛒 Your cart is empty</h3>
+                    <p>Add products from the <a href="products.html">Products page</a></p>
+                </div>
+                <div style="text-align: center; margin-top: 30px;">
+                    <a href="products.html" class="btn">Continue Shopping</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            showCartSummary();
+            const emptyCart = document.getElementById('emptyCart');
+            if (cart.length > 0) {
+                emptyCart.style.display = 'none';
+                calculateCartTotal();
+            }
+        });
+    </script>
+</body>
+</html>

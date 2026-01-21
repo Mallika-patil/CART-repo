@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Cart - Products</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="calculator.html">Cart <span id="cartCount" class="cart-count" style="display:none;">0</span></a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <section>
+        <div class="container">
+            <h2>🌿 Our Eco-Friendly Products</h2>
+            <div class="grid">
+                <div class="card">
+                    <div style="font-size: 4em; margin-bottom: 20px;">🛍️</div>
+                    <h3>Reusable Shopping Bags</h3>
+                    <p class="price">₹199</p>
+                    <p>Made from recycled ocean plastic.</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('Reusable Shopping Bag', 199)">Add to Cart</button>
+                </div>
+                <div class="card">
+                    <div style="font-size: 4em; margin-bottom: 20px;">🥤</div>
+                    <h3>Stainless Steel Bottles</h3>
+                    <p class="price">₹499</p>
+                    <p>24hr cold retention. Lifetime warranty.</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('Stainless Steel Bottle', 499)">Add to Cart</button>
+                </div>
+                <div class="card">
+                    <div style="font-size: 4em; margin-bottom: 20px;">🥢</div>
+                    <h3>Bamboo Cutlery Set</h3>
+                    <p class="price">₹299</p>
+                    <p>5-piece set with case.</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('Bamboo Cutlery Set', 299)">Add to Cart</button>
+                </div>
+                <div class="card">
+                    <div style="font-size: 4em; margin-bottom: 20px;">🧺</div>
+                    <h3>Organic Cotton Tote</h3>
+                    <p class="price">₹149</p>
+                    <p>Supports local farmers.</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('Organic Cotton Tote', 149)">Add to Cart</button>
+                </div>
+                <div class="card">
+                    <div style="font-size: 4em; margin-bottom: 20px;">🥡</div>
+                    <h3>Bee Wax Wraps</h3>
+                    <p class="price">₹349</p>
+                    <p>Plastic wrap alternative.</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('Bee Wax Wraps', 349)">Add to Cart</button>
+                </div>
+                <div class="card">
+                    <div style="font-size: 4em; margin-bottom: 20px;">🪥</div>
+                    <h3>Bamboo Toothbrush</h3>
+                    <p class="price">₹99</p>
+                    <p>Biodegradable handle.</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('Bamboo Toothbrush', 99)">Add to Cart</button>
+                </div>
+                <!-- <div class="card">
+                    <div style="font-size: 4em; margin-bottom: 20px;">🎁</div>
+                    <h3>Reusable gift wrapper</h3>
+                    <p class="price">₹99</p>
+                    <p>Eco friendly and stylish</p>
+                    <button class="btn btn-add-cart" onclick="addToCart('Reusable gift wrapper',99)">Add to Cart</button>
+                </div> -->
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="calculator.html" class="btn">View Cart & Calculate Total →</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

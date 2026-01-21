@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Cart - Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="calculator.html">Pricing</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <section>
+        <div class="container">
+            <h2>📞 Get In Touch</h2>
+            <div class="grid-2">
+                
+                <!-- Contact Information Card -->
+                <div class="card">
+                    <h3>🌿 Visit Us</h3>
+                    <p><strong>📍 Location:</strong><br>Bengaluru, Karnataka, India</p>
+                    <p><strong>📧 Email:</strong><br>eco.cart@gmail.com</p>
+                    <p><strong>📱 Phone:</strong><br>+91 98765 43210</p>
+                    <p><strong>🕒 Hours:</strong><br>Mon-Sat: 9AM - 7PM</p>
+                </div>
+
+                <!-- Feedback Form -->
+                <form id="feedbackForm" onsubmit="return validateForm(event)">
+                    
+                    <!-- Name -->
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" id="name" placeholder="Enter your name">
+                        <div class="error" id="nameError">❌ Name must be at least 2 characters</div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label>Your Email</label>
+                        <input type="email" id="email" placeholder="your@email.com">
+                        <div class="error" id="emailError">❌ Please enter a valid email address</div>
+                    </div>
+
+                    <!-- ⭐ ADDED MOBILE NUMBER FIELD ⭐ -->
+                    <div class="form-group">
+                        <label>Mobile Number</label>
+                        <input type="text" id="mobile" placeholder="Enter 10-digit number">
+                        <div class="error" id="mobileError">❌ Enter a valid 10-digit mobile number (starts with 6-9)</div>
+                    </div>
+                    <!-- END -->
+
+                    <!-- Rating -->
+                    <div class="form-group">
+                        <label>Rating</label>
+                        <select id="rating">
+                            <option value="">Select rating...</option>
+                            <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                            <option value="4">⭐⭐⭐⭐ Good</option>
+                            <option value="3">⭐⭐⭐ Average</option>
+                            <option value="2">⭐⭐ Poor</option>
+                            <option value="1">⭐ Very Poor</option>
+                        </select>
+                    </div>
+
+                    <!-- Feedback Message -->
+                    <div class="form-group">
+                        <label>Your Feedback</label>
+                        <textarea id="message" placeholder="Tell us about your experience..."></textarea>
+                        <div class="error" id="messageError">❌ Feedback must be at least 10 characters</div>
+                    </div>
+
+                    <!-- Submit -->
+                    <button type="submit" class="btn" style="width: 100%;">Submit Feedback 🌿</button>
+
+                    <!-- Success Message -->
+                    <div class="success" id="successMsg">Thank you for your feedback! Your voice helps us grow greener! 🌱</div>
+
+                    <!-- View Saved Feedback -->
+                    <button id="viewFeedbackBtn" onclick="viewFeedbacks()" class="btn"
+                        style="width:100%; margin-top:20px; background:#ff9800;">📋 View All Saved Feedbacks</button>
+
+                    <div id="feedbackList" style="display:none; margin-top:30px;"></div>
+                    <button type="button" class="btn" id="quickClearBtn" style="width:100%; margin-top:20px; background:#4caf50;">
+    ✨ Quick Clear & Thank You
+</button>
+
+<!-- Area to show thank you message -->
+<div id="quickThankYou" style="display:none; margin-top:20px; color:#2e7d32; font-weight:bold; font-size:1.2em;"></div>
+
+                    <!-- Clear Local Storage -->
+                    <button onclick="localStorage.clear(); location.reload();" class="btn"
+                        style="width:100%; margin-top:15px; background:#d32f2f;">🗑️ Clear All Data</button>
+        </form>
+                
+                
+
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
